@@ -261,7 +261,7 @@ http://localhost:8080/FOODAPP
 **Navya M**
 
 - GitHub: https://github.com/Navya-2323
-- LinkedIn: www.linkedin.com/in/navya-m-266579284
+- LinkedIn: [www.linkedin.com/in/navya-m-266579284](https://www.linkedin.com/in/navya-m-9b91b8269/)
 
 ---
 
